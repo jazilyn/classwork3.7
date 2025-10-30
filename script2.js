@@ -20,14 +20,6 @@ document.getElementById("multiplicationbutton").addEventListener("click", functi
     }
 });
 */
-//functional components - card itself is functional 
-//click - mouse up, mouse down, keyboard up / down, 
-//tag name - multiple elements at a time 
-//getElementByTagName(//button)[//0]
-//gets the add button 
-//
-//getelementbyclassname()[]
-//same rules as tag 
 
 
 document.getElementsByClassName("card"){ 
